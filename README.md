@@ -13,4 +13,4 @@ This project analyzes ecommerce sales data to extract insights such as:
 ## How to Run
 1. Clone the repo  
 2. Install dependencies from `requirements.txt`  
-3. Open `file.ipynb` and run cells.
+3. Open `file.ipynb` and run cells
