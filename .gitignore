@@ -1,0 +1,13 @@
+#Ignore virtual environment
+venv/
+
+*.csv
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+#s Ignore Python cache
+__pycache__/
+*.pyc
+
+data preprocessing.ipynb/
